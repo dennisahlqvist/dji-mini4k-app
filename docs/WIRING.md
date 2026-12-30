@@ -5,7 +5,7 @@ captured in order to work the protocol out. Two approaches:
 
 ## A. Software tap on a rooted Android device (what was actually used)
 
-The RC-N1C connects to the phone/tablet as a USB accessory, exposed as
+The RC-N1 (Mini 2) and RC-N1C (Mini 4K original) connect to the phone/tablet as a USB accessory, exposed as
 `/dev/usb_accessory`. On a rooted device you can watch that file descriptor while DJI Fly
 drives the link:
 

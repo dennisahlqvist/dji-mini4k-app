@@ -1,16 +1,21 @@
-# Protocol notes (DJI Mini 4K over RC-N1C, DUML/USB)
+# Protocol notes (DUML/USB)
 
-These are interoperability findings worked out from recordings of the author's own
-aircraft. Opcodes are written `cmdset/cmdid` in hex. Only things seen in the author's own
-captures are treated as confirmed. Human-readable opcode names come from `dji-firmware-tools`
-(see THIRD_PARTY.md).
+These notes were worked out from recordings of the **original author's DJI Mini 4K +
+RC-N1C**. This Mini 2 rewrite still uses the same opcodes. **None of the Mini 4K
+captures have been repeated on a Mini 2** in this fork. Opcodes are written
+`cmdset/cmdid` in hex. Only things seen in those Mini 4K captures are treated as
+confirmed *for that aircraft*. Human-readable opcode names come from
+`dji-firmware-tools` (see THIRD_PARTY.md). Mini 2 identity and spec differences
+are in [`MINI2.md`](MINI2.md).
 
 ## Transport
 
 - The controller presents a **USB accessory** (AOA). The app opens it with
   `UsbManager.openAccessory` — no root needed. It registers DJI's own accessory filter
-  strings (`manufacturer="DJI"`, models `com.dji.logiclink`, `com.dji.link`, `WM160`) so
-  Android offers this app when the RC-N1C is plugged in.
+  strings (`manufacturer="DJI"`, models `com.dji.logiclink`, `com.dji.link`, `WM161`,
+  and `WM160`) so Android can offer this app when the RC-N1 is plugged in. `WM161`
+  is the Mini 2 product code. `WM160` is the Mavic Mini code and is kept because
+  some DJI filters still list it.
 - DUML frames and the live video share the one link. DUML framing is the standard
   `0x55` start, length, header CRC, payload, CRC — see `tools/duml.py` for a byte-exact
   codec, and `tools/mitschnitt.py` / `tools/auswerten.py` for capture and analysis.

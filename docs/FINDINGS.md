@@ -1,7 +1,8 @@
 # Findings — what works, what doesn't
 
-Worked out from captures of the author's own DJI Mini 4K + RC-N1C. "Confirmed" means seen
-in the author's own recordings or flown; everything else is called out.
+Worked out from captures of the **original author's** DJI Mini 4K + RC-N1C. "Confirmed"
+means seen in those recordings or flown **on that Mini 4K**. The Mini 2 rewrite has
+**not** repeated these flights. Mini 2 identity notes are in [`MINI2.md`](MINI2.md).
 
 ## Works
 

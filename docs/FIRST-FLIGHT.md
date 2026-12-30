@@ -2,8 +2,13 @@
 
 Take the automatic features into the air **one step at a time**. Only start a step once the
 previous one ran without surprises. On anything unexpected: **STOP**, then fly on with the
-sticks. So far only "follow" has actually flown (five runs of 14–21 s); everything else,
-including the camera tracking, is simulation-tested only.
+sticks.
+
+**Mini 2 rewrite: nothing on this list has been flown on a Mini 2.** The original Mini 4K
+app flew "follow" five times (14–21 s). Do not treat that as Mini 2 evidence. Before any
+of the steps below, confirm on the bench (props off) that the RC-N1 opens, live view
+runs, OSD type reads as Mini 2 (63), and `03/80` actually hands authority to the app.
+If authority never leaves the RC, stop — do not fly with this app.
 
 ## Before every flight, and after every battery swap: the release
 

@@ -4,7 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /** Fliegt Punkte und Kreise selbst ab: aus Ort und Ziel 20-mal je Sekunde ein Tempo fuer den virtuellen Knueppel (03/8e).
- *  Die Mini 4K beantwortet DJIs Missionsbefehle nicht (Test 2026-12-29), darum steuert die App. Ohne Android, damit simulierbar.
+ *  Native Wegpunkt-Uploads (03/82…) sind auf der Mini 2 ungetestet; die Mini 4K hat sie nicht beantwortet. Darum steuert die App jeden Punkt selbst. Ohne Android, damit simulierbar.
  *  Grundregel: Bei jeder Unklarheit anhalten und die Steuerung zurueckgeben, nie von selbst weiterfliegen. */
 final class Flieger {
     interface Drohne { long jetzt(); /** Zeit der letzten Flugdaten */ long osdMs(); boolean motoren(); int modus(); int steuert(); int akku(); int sats();
