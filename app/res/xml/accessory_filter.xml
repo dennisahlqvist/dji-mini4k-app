@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Strings aus DJI Flys eigenem Filter: so bietet Android UNSERE App an,
-         sobald die RC-N1C im Accessory-Modus eingesteckt wird. -->
+    <!-- DJI-Accessory-Strings: RC-N1 meldet sich als com.dji.logiclink / com.dji.link.
+         WM161 ist der Produktcode der Mini 2; WM160 bleibt, weil manche Filter ihn noch nennen. -->
     <usb-accessory manufacturer="DJI" model="com.dji.logiclink" />
     <usb-accessory manufacturer="DJI" model="com.dji.link" />
+    <usb-accessory manufacturer="DJI" model="WM161" />
     <usb-accessory manufacturer="DJI" model="WM160" />
 </resources>

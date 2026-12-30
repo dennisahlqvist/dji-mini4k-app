@@ -34,6 +34,11 @@ authors and keeps its own license; all are GPL-compatible.
 
 ## Trademarks
 
-"DJI", "Mini 4K", "RC-N1C" and related names are trademarks of their respective owner.
+"DJI", "Mini 2", "Mini 4K", "RC-N1" and "RC-N1C" are trademarks of their respective owner.
 This project is unofficial and not affiliated with or endorsed by DJI. The names are used
 only to describe what the software interoperates with.
+
+## Original project
+
+Mini4K Bridge by **swigggis** ([swigggis/dji-mini4k-app](https://github.com/swigggis/dji-mini4k-app)),
+GPL-3.0. This repository is a Mini 2 adaptation of that work.

@@ -2,12 +2,12 @@ package de.mini4k.bruecke;
 
 /** Virtueller Stick 03/8e, 17 Byte: flag 0x4a + 4 x float32 LE = vor, rechts, hoch, gier (auf die Nase bezogen).
  *  Belegt im Flug 2026-12-28 14:54 bei Kurs -130 Grad: Feld 1 + = vor, Feld 2 + = rechts (gemessen ueber vN/vO).
- *  DJIs Klasse nennt die Felder roll/pitch/yaw/throttle, die Mini 4K liest sie wie CtrlData im Onboard-SDK. */
+ *  DJIs Klasse nennt die Felder roll/pitch/yaw/throttle; die Mini 2 liest sie wie CtrlData im Onboard-SDK (auf der Mini 4K so gemessen, auf der Mini 2 ungetestet). */
 final class Steuerung {
     static final int FLAG = 0x4a;
-    /** m/s waagerecht, m/s steigen, m/s sinken, Grad/s drehen. Sport: 17 m/s auf Wunsch, DJIs SDK-Doku nennt 15 fuer den virtuellen Knueppel (4 steigen, 100 Grad/s). */
+    /** m/s waagerecht, m/s steigen, m/s sinken, Grad/s drehen. Sport 16 m/s = Datenblatt der Mini 2. */
     enum Modus {
-        CINE("Cine",3f,1f,1f,25f), NORMAL("Default",8f,2.5f,2f,60f), SPORT("Sport",17f,4f,3f,100f);
+        CINE("Cine",3f,1f,1f,25f), NORMAL("Default",8f,2.5f,2f,60f), SPORT("Sport",Modell.SPORT_MS,4f,3f,100f);
         final String name; final float weit, hoch, runter, gier;
         Modus(String n,float w,float h,float r,float g){ name=n; weit=w; hoch=h; runter=r; gier=g; }
     }

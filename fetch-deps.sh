@@ -30,4 +30,4 @@ echo "  $LIB/ort-klassen.jar"
 echo "  $LIB/arm64-v8a/libonnxruntime.so"
 echo "  $LIB/arm64-v8a/libonnxruntime4j_jni.so"
 echo
-echo "Now build with: cd app && ./build.sh   (see BUILD.md for the toolchain)."
+echo "Now build with: ./gradlew assembleDebug   (see BUILD.md)."

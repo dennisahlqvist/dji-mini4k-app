@@ -8,3 +8,10 @@ app/debug.keystore
 # python
 __pycache__/
 *.pyc
+# Gradle
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
