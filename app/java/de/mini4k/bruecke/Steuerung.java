@@ -5,7 +5,7 @@ package de.mini4k.bruecke;
  *  DJIs Klasse nennt die Felder roll/pitch/yaw/throttle; die Mini 2 liest sie wie CtrlData im Onboard-SDK (auf der Mini 4K so gemessen, auf der Mini 2 ungetestet). */
 final class Steuerung {
     static final int FLAG = 0x4a;
-    /** m/s waagerecht, m/s steigen, m/s sinken, Grad/s drehen. Sport 16 m/s = Datenblatt der Mini 2. */
+    /** m/s waagerecht, m/s steigen, m/s sinken, Grad/s drehen. Air-3-Datenblatt: Sport 21, Normal 12. Auf diesem Zweig sendet die App keine Knueppel. */
     enum Modus {
         CINE("Cine",3f,1f,1f,25f), NORMAL("Default",8f,2.5f,2f,60f), SPORT("Sport",Modell.SPORT_MS,4f,3f,100f);
         final String name; final float weit, hoch, runter, gier;

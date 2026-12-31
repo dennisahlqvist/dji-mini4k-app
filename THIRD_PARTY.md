@@ -34,7 +34,7 @@ authors and keeps its own license; all are GPL-compatible.
 
 ## Trademarks
 
-"DJI", "Mini 2", "Mini 4K", "RC-N1" and "RC-N1C" are trademarks of their respective owner.
+"DJI", "Air 3", "Mini 2", "Mini 4K", "RC-N1", "RC-N1C", "RC-N2" and "DJI RC 2" are trademarks of their respective owner.
 This project is unofficial and not affiliated with or endorsed by DJI. The names are used
 only to describe what the software interoperates with.
 

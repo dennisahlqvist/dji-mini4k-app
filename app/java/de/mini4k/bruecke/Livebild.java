@@ -33,7 +33,7 @@ final class Livebild {
             try { while(b==null||!b.schluessel) b=q.take();
                 final boolean avc=b.h264; String art=avc?"video/avc":"video/hevc"; byte[] vor=b.vorspann;
                 c=MediaCodec.createDecoderByType(art);
-                MediaFormat f=MediaFormat.createVideoFormat(art,1280,720); f.setInteger(MediaFormat.KEY_MAX_INPUT_SIZE,1<<20);
+                MediaFormat f=MediaFormat.createVideoFormat(art,Modell.LIVE_B,Modell.LIVE_H); f.setInteger(MediaFormat.KEY_MAX_INPUT_SIZE,1<<20);
                 if(schnell){ if(android.os.Build.VERSION.SDK_INT>=30) f.setInteger("low-latency",1); f.setInteger(MediaFormat.KEY_PRIORITY,0); f.setInteger(MediaFormat.KEY_OPERATING_RATE,240); }   // hoeherer Takt: 16 -> 9 ms je Bild
                 c.setCallback(l,h); c.configure(f,s,null,0); c.start(); Protokoll.i(MainActivity.TAG,"LIVEBILD Decoder "+c.getName()+(schnell?"":" (einfach)")); l.seit=MainActivity.uhr();
                 while(th==Thread.currentThread()&&l.fehler==null){

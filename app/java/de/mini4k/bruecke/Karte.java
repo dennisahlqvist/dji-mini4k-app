@@ -13,7 +13,7 @@ import java.util.concurrent.*;
 /** Karte (basemap.de) und Luftbild (LGLN, Niedersachsen, 20 cm) mit Plattenspeicher, dazu Gebaeudeumrisse aus OpenStreetMap.
  *  Alles einmal Geladene bleibt auf dem Tablet und ist draussen ohne Internet da. */
 final class Kartendaten {
-    static final int KARTE=0, LUFT=1; static final String KENNUNG="Mini2-Planer/2.2";
+    static final int KARTE=0, LUFT=1; static final String KENNUNG="Air3-Planer/2.2";
     static final int[] MAXZ={19,18};
     static final class Haus { double[][] u; double hoehe=-1, s=90, n=-90, w=180, o=-180; }
 

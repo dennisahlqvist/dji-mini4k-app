@@ -7,10 +7,10 @@ import java.util.*;
 final class Kamera {
     interface Draht { /** Antwort der Kamera ab Quittungsbyte, null = keine. */ byte[] frage(int id,byte[] d,String was,int ms); long jetzt(); void warte(long ms); }
     static final int PROGRAMM=1, ZEIT=2, MANUELL=4, RAW=0, JPEG=1, RAW_JPEG=2;
-    static final int[] ISO={100,200,400,800,1600,3200}, ISO_CODE={3,4,5,6,7,8};   // Mini-2-Datenblatt 100-3200; Zwischenstufen auf der Mini 4K abgelehnt (e3), auf der Mini 2 ungetestet
-    static final String[] ZEITEN={"1/8000","1/6400","1/5000","1/4000","1/3200","1/2500","1/2000","1/1600","1/1250","1/1000","1/800","1/640","1/500","1/400","1/320","1/240","1/200","1/160","1/120","1/100","1/80","1/60","1/50","1/40","1/30","1/25","1/20","1/15","1/12.5","1/10","1/8","1/6.25","1/5","1/4","1/3","1/2.5","1/2","1/1.67","1/1.25","1","1.3","1.6","2","2.5","3","3.2","4"};
-    static final String[] AUFL={"4K","2,7K","1080p"}; private static final int[][] AUFL_CODE={{16},{31,45,24},{10}};
-    static final int[] RATE={24,25,30,48,50,60}; private static final int[][] RATE_CODE={{1,13},{2},{3,14},{4,15},{5},{6,16}};
+    static final int[] ISO={100,200,400,800,1600,3200,6400}, ISO_CODE={3,4,5,6,7,8,9};   // Air-3-Datenblatt Video Normal 100-6400. DUML-Codes der Mini 4K, auf der Air 3 ungetestet. Setzen ist gesperrt.
+    static final String[] ZEITEN={"1/16000","1/8000","1/6400","1/5000","1/4000","1/3200","1/2500","1/2000","1/1600","1/1250","1/1000","1/800","1/640","1/500","1/400","1/320","1/240","1/200","1/160","1/120","1/100","1/80","1/60","1/50","1/40","1/30","1/25","1/20","1/15","1/12.5","1/10","1/8","1/6.25","1/5","1/4","1/3","1/2.5","1/2","1/1.67","1/1.25","1","1.3","1.6","2","2.5","3","3.2","4"};
+    static final String[] AUFL={"4K","1080p"}; private static final int[][] AUFL_CODE={{16},{10}};
+    static final int[] RATE={24,25,30,48,50,60,100}; private static final int[][] RATE_CODE={{1,13},{2},{3,14},{4,15},{5},{6,16},{7}};   // 100 = Datenblatt 4K/100, DUML-Code unbestaetigt
 
     private final Draht d; private volatile byte[] s; volatile long statusMs=0;
     Kamera(Draht d){ this.d=d; }

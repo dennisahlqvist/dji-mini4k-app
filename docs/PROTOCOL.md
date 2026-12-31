@@ -1,5 +1,8 @@
 # Protocol notes (DUML/USB)
 
+**Air 3 branch:** these Mini 4K captures are not Air 3 evidence. App flight is
+locked. See [`AIR3.md`](AIR3.md).
+
 These notes were worked out from recordings of the **original author's DJI Mini 4K +
 RC-N1C**. This Mini 2 rewrite still uses the same opcodes. **None of the Mini 4K
 captures have been repeated on a Mini 2** in this fork. Opcodes are written

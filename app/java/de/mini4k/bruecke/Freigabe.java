@@ -1,7 +1,7 @@
 package de.mini4k.bruecke;
 
 /** Was die Drohne selbst gerade zulaesst. Sie meldet es in 03/44 (Hoehengrenze und Grund) und 03/53 (Rand erreicht); die App liest es nur und richtet sich danach.
- *  Ohne Freigabe durch DJI Fly gelten 30 m Hoehe und 50 m Umkreis (Mini-2-Handbuch: ohne App-Login). Die 20-m-Grenze fuer App-Knueppel wurde an der Mini 4K gemessen (29.12.2026) und ist auf der Mini 2 ungetestet.
+ *  Ohne DJI Fly nennt das Air-3-Handbuch 30 m Hoehe und 50 m Umkreis. Die 20-m-Grenze fuer App-Knueppel stammt von der Mini 4K und ist auf der Air 3 ungetestet. App-Flug ist auf diesem Zweig gesperrt.
  *  Die Freigabe gilt bis zum Ausschalten der Drohne, nach jedem Akkuwechsel fehlt sie wieder. Geben kann sie nur DJI Fly. */
 final class Freigabe {
     static final int FEHLT=10, RAND=0x200, LOGGEN=0x6ac0; /** So weit vom Startpunkt plant die App ohne Freigabe (m), mit Abstand zu den gemessenen 19,4 m. */ static final double KREIS=19;
