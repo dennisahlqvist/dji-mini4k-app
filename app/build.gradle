@@ -10,8 +10,8 @@ android {
         applicationId "de.mini4k.bruecke"
         minSdk 24
         targetSdk 34
-        versionCode 21
-        versionName "5.1-mini2"
+        versionCode 22
+        versionName "5.2-air3"
         ndk {
             abiFilters "arm64-v8a"
         }

@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- DJI-Accessory-Strings: RC-N1 meldet sich als com.dji.logiclink / com.dji.link.
-         WM161 ist der Produktcode der Mini 2; WM160 bleibt, weil manche Filter ihn noch nennen. -->
+    <!-- RC-N2 meldet sich als DJI / com.dji.logiclink (Beschreibung oft "DJI RC-N2/3").
+         WA233 ist der Produktcode der Air 3. Die Mini-2-Strings bleiben, falls ein Filter sie noch nennt.
+         DJI RC 2 hat einen eigenen Bildschirm und ist kein USB-Accessory fuer diese App. -->
     <usb-accessory manufacturer="DJI" model="com.dji.logiclink" />
     <usb-accessory manufacturer="DJI" model="com.dji.link" />
+    <usb-accessory manufacturer="DJI" model="WA233" />
     <usb-accessory manufacturer="DJI" model="WM161" />
     <usb-accessory manufacturer="DJI" model="WM160" />
 </resources>

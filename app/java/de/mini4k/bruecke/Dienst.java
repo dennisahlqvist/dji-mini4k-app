@@ -8,7 +8,7 @@ import android.os.IBinder;
 public class Dienst extends Service {
     @Override public int onStartCommand(Intent i,int f,int id){
         getSystemService(NotificationManager.class).createNotificationChannel(new NotificationChannel("flug","Verbindung zur Drohne",NotificationManager.IMPORTANCE_LOW));
-        try { startForeground(1,new Notification.Builder(this,"flug").setSmallIcon(android.R.drawable.ic_menu_send).setContentTitle("Mini2 verbunden")
+        try { startForeground(1,new Notification.Builder(this,"flug").setSmallIcon(android.R.drawable.ic_menu_send).setContentTitle("Air3 verbunden")
             .setContentIntent(PendingIntent.getActivity(this,0,new Intent(this,MainActivity.class),PendingIntent.FLAG_IMMUTABLE)).build()); }
         catch(RuntimeException e){ Protokoll.e(MainActivity.TAG,"Dienst",e); stopSelf(); }        // ohne Dienst laeuft die App weiter, nur ohne Schutz vor dem Aufraeumen
         return START_NOT_STICKY;

@@ -4,7 +4,7 @@ package de.mini4k.bruecke;
  *  drei i16 (Gieren, Rollen, Neigen), dann 80 00, alle 40 ms, ohne Quittung. 200 = 20 Grad/s, negativ = nach unten. Groesser als 200 kam nie vor.
  *  Rueckmeldung ist 04/05. Ohne frische Rueckmeldung, beim Drehen am Raedchen oder nach 12 s endet die Fahrt mit Tempo 0. */
 final class Gimbal {
-    static final int MAX=200, TAKT=40; static final double UNTEN=-90, OBEN=20, TEMPO=20;
+    static final int MAX=200, TAKT=40; static final double UNTEN=Modell.GIMBAL_UNTEN, OBEN=Modell.GIMBAL_OBEN, TEMPO=20;
     interface Draht { void tempo(int v); double ist(); /** Alter der Rueckmeldung in ms */ long alter(); boolean verbunden(); boolean raedchen(); void melde(String t); }
     static byte[] paket(int v){ v=Math.max(-MAX,Math.min(MAX,v)); return new byte[]{0,0,0,0,(byte)v,(byte)(v>>8),(byte)0x80,0}; }
     static double grenz(double z){ return Math.max(UNTEN,Math.min(OBEN,z)); }
